@@ -8,7 +8,7 @@ export default function Home() {
         <div className="ancho barra">
           <a className="marca" href="#inicio">
             <img src="/media/blason.webp" alt="" width="32" height="42" />
-            <span>Primax Charcas <small>Capítulo N.º 377</small></span>
+            <span>Primax Charcas 377 <small> N.º 75004</small></span>
           </a>
           <nav aria-label="Navegación principal">
             <a href="#cronograma">Cronograma</a>
@@ -21,7 +21,7 @@ export default function Home() {
         <section className="portada" aria-labelledby="titulo">
           <div className="ancho portada-interior">
             <div className="portada-texto">
-              <p className="ceja"><span className="rombo" /> Capítulo Primax Charcas N.º 377</p>
+              <p className="ceja"><span className="rombo" /> Capítulo Primax Charcas 377 N.º 75004</p>
               <h1 id="titulo">Gestión <em>1-2027</em></h1>
               <p className="bajada">Nuestro cronograma de actividades y los recuerdos de la hermandad.</p>
               <a className="boton-portada" href="#cronograma">Ver cronograma</a>

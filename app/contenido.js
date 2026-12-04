@@ -36,7 +36,7 @@ export const cronograma = [
     { dia: 16, titulo: "Tenida Ordinaria", laminas: [["Facundo Azurduy", "Dar sin esperar, servir sin ser visto"]] },
     { dia: 18, titulo: "Filantrópico del Día del Niño" },
     { dia: 23, titulo: "Balotaje" },
-    { dia: 30, titulo: "Tenida Ordinaria", laminas: [["Esteban Velasquez", "La comodidad de la indiferencia"]] },
+    { dia: 30, titulo: "Tenida Ordinaria", laminas: [["Ignacio Bohorquez", "La comodidad de la indiferencia"]] },
   ],
   [
     { dia: 7, titulo: "Examen de elevación" },
@@ -53,7 +53,7 @@ export const cronograma = [
     { dia: 30, titulo: "Ceremonia de Elevación" },
   ],
   [
-    { dia: 4, titulo: "Tenida Ordinaria", laminas: [["Ignacio Bohorquez", "La distancia entre convivir y comprender"]] },
+    { dia: 4, titulo: "Tenida Ordinaria", laminas: [["Esteban Velasquez", "La distancia entre convivir y comprender"]] },
     { dia: 6, titulo: "Iniciación" },
     { dia: 11, titulo: "Tenida Ordinaria", laminas: [["Segundo consejero", "La interdependencia humana"]] },
     { dia: 18, titulo: "Ceremonia Ordinaria", laminas: [["Primer consejero", "El privilegio de servir, la responsabilidad de liderar"]] },

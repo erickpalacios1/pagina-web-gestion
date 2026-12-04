@@ -25,7 +25,7 @@ export const cronograma = [
     { dia: 21, titulo: "Filantrópica de reforestación" },
   ],
   [
-    { dia: 2, titulo: "Tenida Ordinaria", detalle: " Posible Presentación de Armas", laminas: [["", "Jacks DeMolay: una vida, una convicción"]] },
+    { dia: 2, titulo: "Tenida Ordinaria", detalle: " Posible Presentación de Armas", laminas: [["", "Jacques de Molay: una vida, una convicción"]] },
     {
       dia: 9, titulo: "Tenida Ordinaria", grados: true,
       laminas: [
